@@ -32,3 +32,6 @@ Figures are taken from the dashboard screenshot and may change if the workbook d
 
 ## Data and privacy
 Before publishing, check that the workbook does not contain confidential employee information. Share source data only when you have permission to do so.
+
+## HRK_Analysiskl_Dashboard.xlsx
+github.com/rohit123632/HR-analysis-dashboard/blob/main/HR_Analysis_Dashboard.xlsx.xlsx
